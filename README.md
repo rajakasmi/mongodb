@@ -54,4 +54,8 @@ Afficher la liste finale des contacts
 db.contactlist.find()
 
 
+<<<<<<< HEAD
 Vérifie que la mise à jour et la suppression ont été effectuées correctement.
+=======
+Vérifie que la mise à jour et la suppression ont été effectuées correctement.
+>>>>>>> 3bf1cc166a10b498975c0c81f7e850d97e53a20c
